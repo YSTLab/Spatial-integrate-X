@@ -1,0 +1,78 @@
+source_id,doi,title,publication_date,date_found,url
+MED:41896691,10.1038/s41592-026-03034-9,3d-OT: a deep geometry-aware framework for heterogeneous slices alignment of spatial multi-omics.,2026-03-27,2026-11-28,https://europepmc.org/article/MED/41896691
+MED:38844627,10.1038/s41592-024-02284-9,Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics.,2024-06-06,2026-11-28,https://europepmc.org/article/MED/38844627
+MED:35577957,10.1038/s41592-022-01459-6,Alignment and integration of spatial transcriptomics data.,2022-05-16,2026-11-28,https://europepmc.org/article/MED/35577957
+MED:37592182,10.1038/s41592-023-01972-2,Alignment of spatial genomics data using deep Gaussian processes.,2023-08-17,2026-11-28,https://europepmc.org/article/MED/37592182
+MED:38413725,10.1038/s41588-024-01664-3,BANKSY unifies cell typing and tissue domain segmentation for scalable spatial omics data analysis.,2024-02-27,2026-11-28,https://europepmc.org/article/MED/38413725
+MED:35927760,10.1186/s13059-022-02734-7,BASS: multi-scale and multi-sample analysis enables accurate cell type clustering and spatial domain detection in spatial transcriptomic studies.,2022-08-04,2026-11-28,https://europepmc.org/article/MED/35927760
+MED:38066188,10.1038/s41588-023-01588-4,CellCharter reveals spatial cell niches associated with tissue remodeling and cell plasticity.,2023-12-08,2026-11-28,https://europepmc.org/article/MED/38066188
+MED:42020427,10.1038/s41467-026-71759-4,CellNiche represents cellular microenvironments in atlas-scale spatial omics data with contrastive learning.,2026-04-22,2026-11-28,https://europepmc.org/article/MED/42020427
+Crossref:10.1038/s42256-023-00734-1,10.1038/s42256-023-00734-1,Construction of a 3D whole organism spatial atlas by joint modelling of multiple slices with deep neural networks,2023-10-19,2026-11-28,https://doi.org/10.1038/s42256-023-00734-1
+MED:39747840,10.1038/s41467-024-55204-y,Cooperative integration of spatially resolved multi-omics data with COSMOS.,2025-01-02,2026-11-28,https://europepmc.org/article/MED/39747840
+MED:42043808,10.1002/advs.202523754,Cross-Modal Denoising and Integration of Spatial Multi-Omics Data with CANDIES.,2026-04-27,2026-11-28,https://europepmc.org/article/MED/42043808
+MED:38907114,10.1038/s41592-024-02316-4,Deciphering spatial domains from spatial multi-omics with SpatialGlue.,2024-06-21,2026-11-28,https://europepmc.org/article/MED/38907114
+MED:35365632,10.1038/s41467-022-29439-6,Deciphering spatial domains from spatially resolved transcriptomics with an adaptive graph attention auto-encoder.,2022-04-01,2026-11-28,https://europepmc.org/article/MED/35365632
+MED:42107067,10.1002/advs.75574,Decoding Spatial Heterogeneity and Multi-Omics Regulation with Hierarchical Graph Learning.,2026-05-10,2026-11-28,https://europepmc.org/article/MED/42107067
+MED:40462157,10.1186/s13059-025-03631-5,DeepGFT: identifying spatial domains in spatial transcriptomics of complex and 3D tissue using deep learning and graph Fourier transform.,2025-06-03,2026-11-28,https://europepmc.org/article/MED/40462157
+MED:36250636,10.1093/nar/gkac901,DeepST: identifying spatial domains in spatial transcriptomics by deep learning.,2022-12-01,2026-11-28,https://europepmc.org/article/MED/36250636
+MED:38783067,10.1038/s41592-024-02257-y,Dependency-aware deep generative models for multitasking analysis of spatial omics data.,2024-05-23,2026-11-28,https://europepmc.org/article/MED/38783067
+MED:42168176,10.1038/s41467-026-73114-z,DGAT: a dual-graph attention network for inferring spatial protein landscapes from transcriptomics.,2026-05-21,2026-11-28,https://europepmc.org/article/MED/42168176
+MED:41785324,10.1073/pnas.2517283123,Dissecting spatial patterning and signaling with directional diffusion in spatial multi-omics.,2026-03-05,2026-11-28,https://europepmc.org/article/MED/41785324
+MED:36463283,10.1038/s41467-022-35233-1,Graph-based autoencoder integrates spatial transcriptomics with chromatin images and identifies joint biomarkers for Alzheimer's disease.,2022-12-03,2026-11-28,https://europepmc.org/article/MED/36463283
+MED:39511664,10.1186/s13059-024-03429-x,GraphPCA: a fast and interpretable dimension reduction algorithm for spatial transcriptomics data.,2024-11-07,2026-11-28,https://europepmc.org/article/MED/39511664
+Crossref:10.1609/aaai.v40i2.37104,10.1609/aaai.v40i2.37104,GROVER: Graph-guided Representation of Omics and Vision with Expert Regulation for Adaptive Spatial Multi-omics Fusion,2026-03-14,2026-11-28,https://doi.org/10.1609/aaai.v40i2.37104
+MED:41407925,10.1038/s41592-025-02926-6,High-parameter spatial multi-omics through histology-anchored integration.,2025-12-17,2026-11-28,https://europepmc.org/article/MED/41407925
+MED:41764165,10.1038/s41467-026-70069-z,HRCHY-CytoCommunity identifies hierarchical tissue organization in cell-type spatial maps.,2026-02-28,2026-11-28,https://europepmc.org/article/MED/41764165
+MED:35835774,10.1038/s41467-022-31739-w,Identifying multicellular spatiotemporal organization of cells with SpaceFlow.,2022-07-14,2026-11-28,https://europepmc.org/article/MED/35835774
+MED:39893190,10.1038/s41467-025-56535-0,INSTINCT: Multi-sample integration of spatial chromatin accessibility sequencing data via stochastic domain translation.,2025-02-01,2026-11-28,https://europepmc.org/article/MED/39893190
+MED:41053019,10.1038/s41467-025-63915-z,Integrating cross-sample and cross-modal data for spatial transcriptomics and metabolomics with SpatialMETA.,2025-10-06,2026-11-28,https://europepmc.org/article/MED/41053019
+MED:38177758,10.1038/s43588-023-00528-w,"Integrating spatial transcriptomics data across different conditions, technologies and developmental stages.",2023-10-12,2026-11-28,https://europepmc.org/article/MED/38177758
+MED:41162770,10.1038/s43588-025-00891-w,Integrative deep learning of spatial multi-omics with SWITCH.,2025-10-29,2026-11-28,https://europepmc.org/article/MED/41162770
+MED:39407016,10.1038/s41592-024-02463-8,Interpretable spatially aware dimension reduction of spatial transcriptomics with STAMP.,2024-10-15,2026-11-28,https://europepmc.org/article/MED/39407016
+MED:42045691,10.1038/s41588-026-02579-x,"Interpretable, flexible and spatially aware integration of multiple spatial transcriptomics datasets from diverse sources.",2026-04-27,2026-11-28,https://europepmc.org/article/MED/42045691
+MED:39843746,10.1038/s41586-024-08453-2,Mapping cells through time and space with moscot.,2025-01-22,2026-11-28,https://europepmc.org/article/MED/39843746
+MED:41194133,10.1186/s13059-025-03850-w,"MaskGraphene: an advanced framework for interpretable joint representation for multi-slice, multi-condition spatial transcriptomics.",2025-11-05,2026-11-28,https://europepmc.org/article/MED/41194133
+MED:38182575,10.1038/s41467-023-44367-9,MENDER: fast and scalable tissue structure identification in spatial omics data.,2024-01-05,2026-11-28,https://europepmc.org/article/MED/38182575
+MED:42032296,10.1038/s41588-026-02573-3,Mosaic integration of spatial multi-omics with SpaMosaic.,2026-04-24,2026-11-28,https://europepmc.org/article/MED/42032296
+MED:38504325,10.1186/s13059-024-03213-x,Multi-slice spatial transcriptome domain analysis with SpaDo.,2024-03-19,2026-11-28,https://europepmc.org/article/MED/38504325
+MED:41136370,10.1038/s41467-025-63418-x,MultiGATE: integrative analysis and regulatory inference in spatial multi-omics data via graph representation learning.,2025-10-24,2026-11-28,https://europepmc.org/article/MED/41136370
+MED:42988898,10.1038/s41588-026-02821-6,Multiscale multimodal integration of spatial omics through a deep generative model with CORAL.,2026-11-05,2026-11-28,https://europepmc.org/article/MED/42988898
+MED:41650976,10.1016/j.xgen.2026.101141,MultiSP deciphers tissue structure and multicellular communication from spatial multi-omics data.,2026-02-05,2026-11-28,https://europepmc.org/article/MED/41650976
+MED:42426404,10.1038/s41592-026-03153-3,NicheTrans: spatial-aware cross-omics translation.,2026-07-09,2026-11-28,https://europepmc.org/article/MED/42426404
+MED:37553263,10.1101/gr.277670.123,Partial alignment of multislice spatially resolved transcriptomics data.,2023-07-01,2026-11-28,https://europepmc.org/article/MED/37553263
+Crossref:10.1609/aaai.v39i1.32010,10.1609/aaai.v39i1.32010,PRAGA: Prototype-aware Graph Adaptive Aggregation for Spatial Multi-modal Omics Analysis,2025-04-11,2026-11-28,https://doi.org/10.1609/aaai.v39i1.32010
+MED:36653349,10.1038/s41467-023-35947-w,"Probabilistic embedding, clustering, and alignment for integrating spatial transcriptomics data with PRECAST.",2023-01-18,2026-11-28,https://europepmc.org/article/MED/36653349
+MED:40102688,10.1038/s41588-025-02120-6,Quantitative characterization of cell niches in spatially resolved omics data.,2025-03-18,2026-11-28,https://europepmc.org/article/MED/40102688
+MED:42786290,10.1038/s41592-026-03212-9,ResolVI: addressing noise and bias in spatial transcriptomics.,2026-09-24,2026-11-28,https://europepmc.org/article/MED/42786290
+MED:39815104,10.1038/s41592-024-02574-2,Resolving tissue complexity by multimodal spatial omics modeling with MISO.,2025-01-15,2026-11-28,https://europepmc.org/article/MED/39815104
+Crossref:10.1609/aaai.v40i31.39843,10.1609/aaai.v40i31.39843,Robust Integrative Analysis of Multi-omics Datasets via Nuclear-norm Maximization,2026-03-14,2026-11-28,https://doi.org/10.1609/aaai.v40i31.39843
+MED:39025895,10.1038/s41467-024-50308-x,SANTO: a coarse-to-fine alignment and stitching method for spatial omics.,2024-07-18,2026-11-28,https://europepmc.org/article/MED/39025895
+PPR:PPR1031008,10.1101/2025.06.01.657182,scVIVA: a probabilistic framework for representation of cells and their environments in spatial transcriptomics,2025-06-03,2026-11-28,https://europepmc.org/article/PPR/PPR1031008
+MED:39294367,10.1038/s41592-024-02410-7,Search and match across spatial omics samples at single-cell resolution.,2024-09-18,2026-11-28,https://europepmc.org/article/MED/39294367
+MED:40148341,10.1038/s41467-025-58089-7,SIMVI disentangles intrinsic and spatial-induced cellular states in spatial omics data.,2025-03-27,2026-11-28,https://europepmc.org/article/MED/40148341
+MED:41896208,10.1038/s41467-026-70821-5,SMART: spatial multi-omic aggregation using graph neural networks and metric learning.,2026-03-27,2026-11-28,https://europepmc.org/article/MED/41896208
+MED:41085010,10.1002/advs.202512973,SpaBalance: Balanced Learning for Efficient Spatial Multi-Omics Decoding.,2025-10-14,2026-11-28,https://europepmc.org/article/MED/41085010
+MED:40953305,10.1002/advs.202509090,SpaBatch: Deep Learning-Based Cross-Slice Integration and 3D Spatial Domain Identification in Spatial Transcriptomics.,2025-09-15,2026-11-28,https://europepmc.org/article/MED/40953305
+MED:37990022,10.1038/s41467-023-43220-3,SPACEL: deep learning-based characterization of spatial transcriptome architectures.,2023-11-22,2026-11-28,https://europepmc.org/article/MED/37990022
+MED:40608008,10.1093/bib/bbaf304,spaLLM: enhancing spatial domain analysis in multi-omics data through large language model integration.,2025-07-01,2026-11-28,https://europepmc.org/article/MED/40608008
+MED:42080395,10.1002/advs.75478,SpaMode: A Broadly Applicable Framework for Deciphering Spatial Multi-Omics Using Multimodal Mixture of Disentangled Experts.,2026-05-04,2026-11-28,https://europepmc.org/article/MED/42080395
+MED:40734184,10.1186/s13059-025-03697-1,SpaSEG: unsupervised deep learning for multi-task analysis of spatially resolved transcriptomics.,2025-07-29,2026-11-28,https://europepmc.org/article/MED/40734184
+MED:41398698,10.1186/s13059-025-03895-x,"Spatial transcriptomic alignment, integration, and 3D reconstruction by STAIR.",2025-12-15,2026-11-28,https://europepmc.org/article/MED/41398698
+MED:37945600,10.1038/s41467-023-43105-5,Spatial-linked alignment tool (SLAT) for aligning heterogenous slices.,2023-11-09,2026-11-28,https://europepmc.org/article/MED/37945600
+MED:36859400,10.1038/s41467-023-36796-3,"Spatially informed clustering, integration, and deconvolution of spatial transcriptomics with GraphST.",2023-03-01,2026-11-28,https://europepmc.org/article/MED/36859400
+MED:40551235,10.1186/s13059-025-03636-0,spCLUE: a contrastive learning approach to unified spatial transcriptomics analysis across single-slice and multi-slice data.,2025-06-23,2026-11-28,https://europepmc.org/article/MED/40551235
+MED:36624346,10.1038/s41588-022-01256-z,SPICEMIX enables integrative single-cell spatial modeling of cell identity.,2023-01-09,2026-11-28,https://europepmc.org/article/MED/36624346
+MED:37864231,10.1186/s13059-023-03078-6,"SPIRAL: integrating and aligning spatially resolved transcriptomics data across different experiments, conditions, and technologies.",2023-10-20,2026-11-28,https://europepmc.org/article/MED/37864231
+MED:39870633,10.1038/s41467-025-56276-0,STAIG: Spatial transcriptomics analysis via image-aided graph contrastive learning for domain exploration and alignment-free integration.,2025-01-27,2026-11-28,https://europepmc.org/article/MED/39870633
+MED:38065970,10.1038/s41467-023-43915-7,STalign: Alignment of spatial transcriptomics data using diffeomorphic metric mapping.,2023-12-08,2026-11-28,https://europepmc.org/article/MED/38065970
+MED:40523901,10.1038/s41467-025-60575-x,stClinic dissects clinically relevant niches by integrating spatial multi-slice multi-omics data in dynamic graphs.,2025-06-16,2026-11-28,https://europepmc.org/article/MED/40523901
+MED:39980033,10.1186/s13059-025-03503-y,stDyer enables spatial domain clustering with dynamic graph embedding.,2025-02-20,2026-11-28,https://europepmc.org/article/MED/39980033
+PPR:PPR1221359,10.64898/2026.03.03.709303,Toward Computationally Complete Spatial Omics,2026-03-05,2026-11-28,https://europepmc.org/article/PPR/PPR1221359
+MED:38191930,10.1038/s41592-023-02124-2,Unsupervised and supervised discovery of tissue cellular neighborhoods from cell phenotypes.,2024-01-08,2026-11-28,https://europepmc.org/article/MED/38191930
+MED:38217035,10.1186/s13073-024-01283-x,Unsupervised spatially embedded deep representation of spatial transcriptomics.,2024-01-12,2026-11-28,https://europepmc.org/article/MED/38217035
+MED:43096658,10.1093/bioinformatics/btag871,SPAMO: Spatial Multi-Omics Integration via Dual-Graph Encoding and Neighborhood-Constrained Cross-Modal Fusion.,2026-11-26,2026-11-28,https://europepmc.org/article/MED/43096658
+PPR:PPR1378167,10.64898/2026.11.24.769044,"GASTON-VI efficiently quantifies spatial axes and molecular gradients from multi-sample, multi-modal spatial-omics data",2026-11-25,2026-11-28,https://europepmc.org/article/PPR/PPR1378167
+MED:43089363,10.3390/genes17111367,SWINGOT: Spatially Weighted Integration of Multi-Omics with Graph Optimal Transport.,2026-10-30,2026-11-28,https://europepmc.org/article/MED/43089363
+MED:43074186,10.1093/bioinformatics/btag851,SpatialMuSC: Spatial Graph-Conditioned Diffusion Refinement for Robust Spatial Multi-Omics Integration.,2026-11-23,2026-11-28,https://europepmc.org/article/MED/43074186
+MED:43095596,10.1002/imo2.70139,SpaceNet: Pathology-guided analysis of lesion-associated spatial molecular programs.,2026-09-07,2026-11-28,https://europepmc.org/article/MED/43095596
+MED:43058204,10.1038/s41592-026-03310-8,Space-map: 3D single-cell atlas reconstruction from serial sections.,2026-11-19,2026-11-28,https://europepmc.org/article/MED/43058204

@@ -1,0 +1,19 @@
+source_id,doi,title,publication_date,date_found,url
+Crossref:10.1186/s13059-026-04281-x,10.1186/s13059-026-04281-x,A systematic benchmark of batch effect correction methods for spatial transcriptomics,2026-09-16,2026-11-28,https://doi.org/10.1186/s13059-026-04281-x
+MED:41933187,10.1038/s43588-026-00977-z,Benchmarking alignment methods for spatial transcriptomics data.,2026-04-03,2026-11-28,https://europepmc.org/article/MED/41933187
+MED:39123269,10.1186/s13059-024-03361-0,"Benchmarking clustering, alignment, and integration methods for spatial transcriptomics.",2024-08-09,2026-11-28,https://europepmc.org/article/MED/39123269
+MED:41024097,10.1186/s13059-025-03796-z,Benchmarking multi-slice integration and downstream applications in spatial transcriptomics data analysis.,2025-09-29,2026-11-28,https://europepmc.org/article/MED/41024097
+MED:40640531,10.1038/s41592-025-02737-9,Benchmarking single-cell multi-modal data integrations.,2025-07-10,2026-11-28,https://europepmc.org/article/MED/40640531
+MED:35577954,10.1038/s41592-022-01480-9,Benchmarking spatial and single-cell transcriptomics integration methods for transcript distribution prediction and cell type deconvolution.,2022-05-16,2026-11-28,https://europepmc.org/article/MED/35577954
+MED:38491270,10.1038/s41592-024-02215-8,Benchmarking spatial clustering methods with spatially resolved transcriptomics data.,2024-03-15,2026-11-28,https://europepmc.org/article/MED/38491270
+PPR:PPR1228093,10.64898/2026.01.12.699017,Comprehensive benchmarking of batch integration methods for spatial transcriptomics using a large-scale cancer atlas,2026-01-13,2026-11-28,https://europepmc.org/article/PPR/PPR1228093
+MED:41407925,10.1038/s41592-025-02926-6,High-parameter spatial multi-omics through histology-anchored integration.,2025-12-17,2026-11-28,https://europepmc.org/article/MED/41407925
+MED:42032296,10.1038/s41588-026-02573-3,Mosaic integration of spatial multi-omics with SpaMosaic.,2026-04-24,2026-11-28,https://europepmc.org/article/MED/42032296
+MED:41083898,10.1038/s41592-025-02856-3,Multitask benchmarking of single-cell multimodal omics integration methods.,2025-10-13,2026-11-28,https://europepmc.org/article/MED/41083898
+MED:38347138,10.1038/s41592-024-02184-y,TISSUE: uncertainty-calibrated prediction of single-cell spatial transcriptomics improves downstream analyses.,2024-02-12,2026-11-28,https://europepmc.org/article/MED/38347138
+PPR:PPR1376901,10.64898/2026.11.23.768628,A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics,2026-11-24,2026-11-28,https://europepmc.org/article/PPR/PPR1376901
+MED:43096658,10.1093/bioinformatics/btag871,SPAMO: Spatial Multi-Omics Integration via Dual-Graph Encoding and Neighborhood-Constrained Cross-Modal Fusion.,2026-11-26,2026-11-28,https://europepmc.org/article/MED/43096658
+MED:43074186,10.1093/bioinformatics/btag851,SpatialMuSC: Spatial Graph-Conditioned Diffusion Refinement for Robust Spatial Multi-Omics Integration.,2026-11-23,2026-11-28,https://europepmc.org/article/MED/43074186
+PPR:PPR1371532,10.21203/rs.3.rs-10262522/v1,The STP Open Challenge: A Community Effort to Define and Benchmark Spatial Transcriptome-to-Proteome Prediction,2026-11-19,2026-11-28,https://europepmc.org/article/PPR/PPR1371532
+MED:43058204,10.1038/s41592-026-03310-8,Space-map: 3D single-cell atlas reconstruction from serial sections.,2026-11-19,2026-11-28,https://europepmc.org/article/MED/43058204
+MED:43089363,10.3390/genes17111367,SWINGOT: Spatially Weighted Integration of Multi-Omics with Graph Optimal Transport.,2026-10-30,2026-11-28,https://europepmc.org/article/MED/43089363

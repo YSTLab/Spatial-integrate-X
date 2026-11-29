@@ -1,0 +1,83 @@
+# Update log
+
+Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
+
+## 2026-11-29
+
+- Methods: 1 record added.
+- Benchmarking: 0 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [TNF inhibition reveals a reversible component of age-associated sinoatrial node dysfunction](https://europepmc.org/article/PPR/PPR1380525) |
+
+## 2026-11-28
+
+- Initial catalogue import: 73 methods records and 15 benchmarking records.
+- Methods: 52 records added.
+- Benchmarking: 10 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [A deep-learning microglial response score integrates single-cell and spatial transcriptomics for Alzheimer's disease stratification.](https://europepmc.org/article/MED/43075057) |
+| Methods | [A Multimodal Gene Expression Atlas Resolves the Cellular Context of Heterosis in Maize Roots](https://europepmc.org/article/PPR/PPR1375075) |
+| Methods | [A public-data spatial transcriptomic framework for invasive lung adenocarcinoma tumor ecosystems and prognosis.](https://europepmc.org/article/MED/43056411) |
+| Methods | [A Spatial and Single-Cell Atlas of Early Human Alveolar Bone Healing.](https://europepmc.org/article/MED/43077728) |
+| Methods | [A Spatiotemporal Embryonic Atlas of Bombyx mori Integrating Single-Nucleus RNA Sequencing and Spatial Transcriptomics](https://europepmc.org/article/PPR/PPR1379325) |
+| Methods | [A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics](https://europepmc.org/article/PPR/PPR1376901) |
+| Methods | [Aberrant lipid metabolic reprogramming accelerates gastric cancer malignancy through diminished ceramide-driven ALPP inhibition.](https://europepmc.org/article/MED/43099699) |
+| Methods | [An Integrated Single-cell Multi-Omics Atlas of the Human Optic Nerve](https://europepmc.org/article/PPR/PPR1376450) |
+| Methods | [An SPP1-Associated Macrophage State Marks Lesion-Centred Inflammatory Persistence During Subacute Spinal Cord Injury.](https://europepmc.org/article/MED/43073601) |
+| Methods | [Artificial intelligence and multi-omics integration for cardiac regeneration: from cell fate decoding to clinical translation.](https://europepmc.org/article/MED/43075039) |
+| Methods | [Beyond Structural Classification: A 4S+G Functional Framework for Non-Coding RNA Biology in Cancer and Its Therapeutic Implications.](https://europepmc.org/article/MED/43089989) |
+| Methods | [Building plant 3D digital twins via AI-powered cell atlases: technological advances, applications, and future perspectives.](https://europepmc.org/article/MED/43068614) |
+| Methods | [Cancer-associated fibroblasts in glioblastoma: from cellular identity to microenvironmental remodeling and therapeutic translation.](https://europepmc.org/article/MED/43095454) |
+| Methods | [CCR5 Marks an Immunosuppressive Macrophage-Associated Microenvironment and Predicts Poor Prognosis in Glioma: An Integrative Multi-Omics Analysis.](https://europepmc.org/article/MED/43087705) |
+| Methods | [Crotonylation-Associated Transcriptional States Mark a Fibroblast-Enriched Tumor Ecosystem in Ovarian Cancer: Single-Cell, Spatial, and Perturbation-Informed Evidence.](https://europepmc.org/article/MED/43087675) |
+| Methods | [Deciphering the Crosstalk Between Cancer Stemness and the Immune Microenvironment in Melanoma: A Single-Cell Transcriptomic Analysis.](https://europepmc.org/article/MED/43096356) |
+| Methods | [Deciphering the platinum resistance heterogeneity landscape of Ovarian cancer through integrated single-cell and spatial transcriptomics data.](https://europepmc.org/article/MED/43086316) |
+| Methods | [Emerging Single-Cell and Spatial Transcriptomics: From Multi-Kingdom Interactions to Genetic Variation and Population Diversity.](https://europepmc.org/article/MED/43081646) |
+| Methods | [Extracellular Vesicles as a Delivery and Therapeutic Platform for RNA- and Protein-Based Cardiovascular Therapeutics: A Multi-Omics, Ancestry-Aware Roadmap.](https://europepmc.org/article/MED/43093375) |
+| Methods | [Ferro-aging-related DPEP1 as a prognostic and immunological target in clear cell renal cell carcinoma.](https://europepmc.org/article/MED/43079518) |
+| Methods | [GASTON-VI efficiently quantifies spatial axes and molecular gradients from multi-sample, multi-modal spatial-omics data](https://europepmc.org/article/PPR/PPR1378167) |
+| Methods | [Genomic and Functional Technologies for Studying Cancer Stem Cell Dynamics, Metastasis, and Therapy Resistance.](https://europepmc.org/article/MED/43089358) |
+| Methods | [Heterogeneity co-evolves with architecture to determine colon cancer outcome.](https://europepmc.org/article/MED/43086445) |
+| Methods | [High-Resolution Spatial Transcriptomics Reveals Millimeter-Scale Malignant Territories and Immune Exclusion patterns in Human Salivary Gland Adenoid Cystic Carcinoma](https://europepmc.org/article/PPR/PPR1373957) |
+| Methods | [Identification and characterization of ion channel-related signatures in ulcerative colitis: an integrated multi-omics and machine learning analysis.](https://europepmc.org/article/MED/43094521) |
+| Methods | [Identification of Toxicological Targets of Benzo&#91;a&#93;pyrene and Its Metabolite BPDE in Lung Adenocarcinoma Revealed by Integrated Network Toxicology, Machine Learning and Multi-Omics.](https://europepmc.org/article/MED/43090370) |
+| Methods | [Imaging insect-microbe symbioses across scales.](https://europepmc.org/article/MED/43078236) |
+| Methods | [Imaging Tumor Plasticity Across Space and Time: From Cell State to Metastatic Dissemination.](https://europepmc.org/article/MED/43088539) |
+| Methods | [Integrated functional genomics and tissue-resolved transcriptomics identify PARD6B as a context-dependent proliferative dependency in high-grade serous ovarian cancer.](https://europepmc.org/article/MED/43094913) |
+| Methods | [Intercellular crosstalk and functional heterogeneity of hepatic stellate cells: A translational framework for chronic liver disease.](https://europepmc.org/article/MED/43100067) |
+| Methods | [Investigating the dynamic interactions between CAR-T cells and the tumor microenvironment: intelligent regulation strategies.](https://europepmc.org/article/MED/43075168) |
+| Methods | [Mechanobiology of osteoarthritis: from mechanical-dose sensing to organelle homeostasis and the emerging concept of mechanical memory.](https://europepmc.org/article/MED/43065639) |
+| Methods | [Multi-level Prediction and Landscape Characterization of Human γδ T Cells Across Single-Cell and Spatial Transcriptomic Atlases](https://europepmc.org/article/PPR/PPR1379305) |
+| Methods | [Neuroinflammation in Parkinson's disease: from glial heterogeneity and gut-brain immune crosstalk to precision therapeutic strategies.](https://europepmc.org/article/MED/43078197) |
+| Methods | [Reprogramming and Epigenetic Modifications: Unraveling the Role of Histone Lactylation in Atherosclerosis.](https://europepmc.org/article/MED/43090070) |
+| Methods | [Sequential Lipidomic and Proteomic MALDI-MSI of Glioblastoma Tissue: A Reproducible Spatial Multi-Omics Workflow.](https://europepmc.org/article/MED/43102552) |
+| Methods | [SOmics: A Machine Learning-Driven Spatial Transcriptomics Tool for Mapping Immune Suppression in Ovarian Cancer.](https://europepmc.org/article/MED/43088404) |
+| Methods | [Space-map: 3D single-cell atlas reconstruction from serial sections.](https://europepmc.org/article/MED/43058204) |
+| Methods | [SpaceNet: Pathology-guided analysis of lesion-associated spatial molecular programs.](https://europepmc.org/article/MED/43095596) |
+| Methods | [SPAMO: Spatial Multi-Omics Integration via Dual-Graph Encoding and Neighborhood-Constrained Cross-Modal Fusion.](https://europepmc.org/article/MED/43096658) |
+| Methods | [Spatial and single-cell transcriptomics identify a CD276-rich vascular matrix-associated CAF state linked to adverse outcomes under targeted therapy-immunotherapy combinations in clear cell renal cell carcinoma.](https://europepmc.org/article/MED/43095013) |
+| Methods | [Spatial organization of immunosuppressive niches is associated with immune exclusion in ETMR.](https://europepmc.org/article/MED/43081928) |
+| Methods | [Spatially Resolved Transcriptomic Correlation Improves the Prediction of Anticancer Drug Candidates.](https://europepmc.org/article/MED/43070941) |
+| Methods | [SpatialMuSC: Spatial Graph-Conditioned Diffusion Refinement for Robust Spatial Multi-Omics Integration.](https://europepmc.org/article/MED/43074186) |
+| Methods | [SWINGOT: Spatially Weighted Integration of Multi-Omics with Graph Optimal Transport.](https://europepmc.org/article/MED/43089363) |
+| Methods | [T-cell-driven immune modulation in osteoarthritis: deciphering the hADSC-macrophage cross-talk.](https://europepmc.org/article/MED/43087040) |
+| Methods | [TBRG4 promotes malignant progression in lung adenocarcinoma: an integrated multi-omics and experimental study.](https://europepmc.org/article/MED/43101298) |
+| Methods | [The Gut-Liver-Brain Axis in Neurodegeneration: Unraveling Metabolic-Immune Crosstalk from Peripheral Sensing to Central Vulnerability.](https://europepmc.org/article/MED/43090628) |
+| Methods | [The predictive dermatome: a technical framework for spatial AI mapping of molecular skin aging.](https://europepmc.org/article/MED/43074928) |
+| Methods | [The Tumor Microenvironment in Esophageal Adenocarcinoma: From Cellular Ecosystems to Therapy-Driven Dynamics.](https://europepmc.org/article/MED/43096165) |
+| Methods | [Tumour immune ecosystem in bone tumours: resolving the bone-tumour paradox from spatial architecture to systemic remodelling.](https://europepmc.org/article/MED/43095471) |
+| Methods | [Uncovering directionally and temporally variable genes with STAVAG.](https://europepmc.org/article/MED/43086391) |
+| Benchmarking | [A public-data spatial transcriptomic framework for invasive lung adenocarcinoma tumor ecosystems and prognosis.](https://europepmc.org/article/MED/43056411) |
+| Benchmarking | [A systematic benchmark evaluation of algorithms for 3D tissue alignment and registration with spatial omics](https://europepmc.org/article/PPR/PPR1376901) |
+| Benchmarking | [Extracellular Vesicles as a Delivery and Therapeutic Platform for RNA- and Protein-Based Cardiovascular Therapeutics: A Multi-Omics, Ancestry-Aware Roadmap.](https://europepmc.org/article/MED/43093375) |
+| Benchmarking | [scICER: clustering stability assessment for integrated single-cell analyses.](https://europepmc.org/article/MED/43036760) |
+| Benchmarking | [Space-map: 3D single-cell atlas reconstruction from serial sections.](https://europepmc.org/article/MED/43058204) |
+| Benchmarking | [SpaceNet: Pathology-guided analysis of lesion-associated spatial molecular programs.](https://europepmc.org/article/MED/43095596) |
+| Benchmarking | [SPAMO: Spatial Multi-Omics Integration via Dual-Graph Encoding and Neighborhood-Constrained Cross-Modal Fusion.](https://europepmc.org/article/MED/43096658) |
+| Benchmarking | [SpatialMuSC: Spatial Graph-Conditioned Diffusion Refinement for Robust Spatial Multi-Omics Integration.](https://europepmc.org/article/MED/43074186) |
+| Benchmarking | [SWINGOT: Spatially Weighted Integration of Multi-Omics with Graph Optimal Transport.](https://europepmc.org/article/MED/43089363) |
+| Benchmarking | [The STP Open Challenge: A Community Effort to Define and Benchmark Spatial Transcriptome-to-Proteome Prediction](https://europepmc.org/article/PPR/PPR1371532) |

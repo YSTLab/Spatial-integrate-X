@@ -1,0 +1,12 @@
+*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/UPDATE_LOG.md
+!/integrate_methods/
+!/integrate_methods/methods.csv
+!/integrate_benchmarking/
+!/integrate_benchmarking/benchmarks.csv
+!/registry.tsv
+!/integrate_methods/README.md
+!/integrate_benchmarking/README.md
