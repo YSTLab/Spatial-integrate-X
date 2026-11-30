@@ -4,8 +4,12 @@ Daily searches are grouped by discovery date (UTC). Counts refer to public recor
 
 ## 2026-11-30
 
-- Methods: 0 records added.
+- Methods: 1 record added.
 - Benchmarking: 0 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [The STP Open Challenge: A Community Effort to Define and Benchmark Spatial Transcriptome-to-Proteome Prediction](https://europepmc.org/article/PPR/PPR1371532) |
 
 ## 2026-11-29
 

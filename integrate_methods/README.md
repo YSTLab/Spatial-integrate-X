@@ -2,6 +2,7 @@
 
 | Date added | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- |
+| 2026-11-30 | The STP Open Challenge: A Community Effort to Define and Benchmark Spatial Transcriptome-to-Proteome Prediction | [PPR:PPR1371532](https://europepmc.org/article/PPR/PPR1371532) | [10.21203/rs.3.rs-10262522/v1](https://doi.org/10.21203/rs.3.rs-10262522/v1) | 2026-11-19 |
 | 2026-11-28 | 3d-OT: a deep geometry-aware framework for heterogeneous slices alignment of spatial multi-omics. | [MED:41896691](https://europepmc.org/article/MED/41896691) | [10.1038/s41592-026-03034-9](https://doi.org/10.1038/s41592-026-03034-9) | 2026-03-27 |
 | 2026-11-28 | Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics. | [MED:38844627](https://europepmc.org/article/MED/38844627) | [10.1038/s41592-024-02284-9](https://doi.org/10.1038/s41592-024-02284-9) | 2024-06-06 |
 | 2026-11-28 | Alignment and integration of spatial transcriptomics data. | [MED:35577957](https://europepmc.org/article/MED/35577957) | [10.1038/s41592-022-01459-6](https://doi.org/10.1038/s41592-022-01459-6) | 2022-05-16 |
