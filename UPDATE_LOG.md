@@ -2,6 +2,20 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-02
+
+- Methods: 5 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Adaptive multi-scale graph learning enhances structural resolution in spatial transcriptomics](https://europepmc.org/article/PPR/PPR1381523) |
+| Methods | [AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States](https://europepmc.org/article/PPR/PPR1381465) |
+| Methods | [Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics.](https://europepmc.org/article/MED/43109556) |
+| Methods | [SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis](https://europepmc.org/article/PPR/PPR1381516) |
+| Methods | [TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization](https://europepmc.org/article/PPR/PPR1381519) |
+| Benchmarking | [AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States](https://europepmc.org/article/PPR/PPR1381465) |
+
 ## 2026-12-01
 
 - Methods: 0 records added.

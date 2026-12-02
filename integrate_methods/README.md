@@ -2,6 +2,11 @@
 
 | Date added | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- |
+| 2026-12-02 | Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics. | [MED:43109556](https://europepmc.org/article/MED/43109556) | [10.1016/j.celrep.2026.118285](https://doi.org/10.1016/j.celrep.2026.118285) | 2026-11-30 |
+| 2026-12-02 | Adaptive multi-scale graph learning enhances structural resolution in spatial transcriptomics | [PPR:PPR1381523](https://europepmc.org/article/PPR/PPR1381523) | [10.64898/2026.11.28.769829](https://doi.org/10.64898/2026.11.28.769829) | 2026-11-30 |
+| 2026-12-02 | TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization | [PPR:PPR1381519](https://europepmc.org/article/PPR/PPR1381519) | [10.64898/2026.11.28.768767](https://doi.org/10.64898/2026.11.28.768767) | 2026-11-30 |
+| 2026-12-02 | SIRUP, a toolkit for spatial B and T cell receptor repertoires, reveals differences between normal and ectopic germinal centers in myasthenia gravis | [PPR:PPR1381516](https://europepmc.org/article/PPR/PPR1381516) | [10.64898/2026.11.28.768937](https://doi.org/10.64898/2026.11.28.768937) | 2026-11-30 |
+| 2026-12-02 | AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States | [PPR:PPR1381465](https://europepmc.org/article/PPR/PPR1381465) | [10.64898/2026.11.27.769742](https://doi.org/10.64898/2026.11.27.769742) | 2026-11-30 |
 | 2026-11-30 | The STP Open Challenge: A Community Effort to Define and Benchmark Spatial Transcriptome-to-Proteome Prediction | [PPR:PPR1371532](https://europepmc.org/article/PPR/PPR1371532) | [10.21203/rs.3.rs-10262522/v1](https://doi.org/10.21203/rs.3.rs-10262522/v1) | 2026-11-19 |
 | 2026-11-28 | 3d-OT: a deep geometry-aware framework for heterogeneous slices alignment of spatial multi-omics. | [MED:41896691](https://europepmc.org/article/MED/41896691) | [10.1038/s41592-026-03034-9](https://doi.org/10.1038/s41592-026-03034-9) | 2026-03-27 |
 | 2026-11-28 | Accurate and efficient integrative reference-informed spatial domain detection for spatial transcriptomics. | [MED:38844627](https://europepmc.org/article/MED/38844627) | [10.1038/s41592-024-02284-9](https://doi.org/10.1038/s41592-024-02284-9) | 2024-06-06 |
