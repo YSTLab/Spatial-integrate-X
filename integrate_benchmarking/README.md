@@ -2,6 +2,7 @@
 
 | Date added | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | Multimodal cell foundation models require synergistic integration beyond alignment. | [MED:43106873](https://europepmc.org/article/MED/43106873) | [10.1038/s42256-026-01328-3](https://doi.org/10.1038/s42256-026-01328-3) | 2026-11-09 |
 | 2026-12-02 | AnatoCoRe: A Geometry-Aware Framework for Cell-Population Correspondence and Gene Repositioning Across Tissue States | [PPR:PPR1381465](https://europepmc.org/article/PPR/PPR1381465) | [10.64898/2026.11.27.769742](https://doi.org/10.64898/2026.11.27.769742) | 2026-11-30 |
 | 2026-11-28 | A systematic benchmark of batch effect correction methods for spatial transcriptomics | [Crossref](https://doi.org/10.1186/s13059-026-04281-x) | [10.1186/s13059-026-04281-x](https://doi.org/10.1186/s13059-026-04281-x) | 2026-09-16 |
 | 2026-11-28 | Benchmarking alignment methods for spatial transcriptomics data. | [MED:41933187](https://europepmc.org/article/MED/41933187) | [10.1038/s43588-026-00977-z](https://doi.org/10.1038/s43588-026-00977-z) | 2026-04-03 |

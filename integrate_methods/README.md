@@ -2,6 +2,8 @@
 
 | Date added | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- |
+| 2026-12-04 | Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP. | [MED:43126901](https://europepmc.org/article/MED/43126901) | [10.1038/s41588-026-02846-x](https://doi.org/10.1038/s41588-026-02846-x) | 2026-12-02 |
+| 2026-12-04 | Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment. | [MED:43130434](https://europepmc.org/article/MED/43130434) | [10.1158/0008-5472.can-26-2170](https://doi.org/10.1158/0008-5472.can-26-2170) | 2026-12-03 |
 | 2026-12-02 | Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics. | [MED:43109556](https://europepmc.org/article/MED/43109556) | [10.1016/j.celrep.2026.118285](https://doi.org/10.1016/j.celrep.2026.118285) | 2026-11-30 |
 | 2026-12-02 | Adaptive multi-scale graph learning enhances structural resolution in spatial transcriptomics | [PPR:PPR1381523](https://europepmc.org/article/PPR/PPR1381523) | [10.64898/2026.11.28.769829](https://doi.org/10.64898/2026.11.28.769829) | 2026-11-30 |
 | 2026-12-02 | TRACE integrates spatial and single-cell transcriptomics to resolve cellular composition and tissue organization | [PPR:PPR1381519](https://europepmc.org/article/PPR/PPR1381519) | [10.64898/2026.11.28.768767](https://doi.org/10.64898/2026.11.28.768767) | 2026-11-30 |

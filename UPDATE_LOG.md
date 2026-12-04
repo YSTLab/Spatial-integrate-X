@@ -2,6 +2,17 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-04
+
+- Methods: 2 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP.](https://europepmc.org/article/MED/43126901) |
+| Methods | [Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment.](https://europepmc.org/article/MED/43130434) |
+| Benchmarking | [Multimodal cell foundation models require synergistic integration beyond alignment.](https://europepmc.org/article/MED/43106873) |
+
 ## 2026-12-03
 
 - Methods: 0 records added.
