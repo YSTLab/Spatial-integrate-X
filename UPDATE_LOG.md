@@ -2,6 +2,15 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-05
+
+- Methods: 1 record added.
+- Benchmarking: 0 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Systems-level modeling of cell migration using spatially-resolved single-cell data.](https://europepmc.org/article/MED/43133191) |
+
 ## 2026-12-04
 
 - Methods: 2 records added.

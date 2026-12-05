@@ -2,6 +2,7 @@
 
 | Date added | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- |
+| 2026-12-05 | Systems-level modeling of cell migration using spatially-resolved single-cell data. | [MED:43133191](https://europepmc.org/article/MED/43133191) | [10.1186/s12859-026-06649-z](https://doi.org/10.1186/s12859-026-06649-z) | 2026-09-11 |
 | 2026-12-04 | Mapping whole-tissue spatial multi-omics at single-cell resolution with STEP. | [MED:43126901](https://europepmc.org/article/MED/43126901) | [10.1038/s41588-026-02846-x](https://doi.org/10.1038/s41588-026-02846-x) | 2026-12-02 |
 | 2026-12-04 | Multiscale Spatial Integration of Histology and Transcriptomics Uncovers Hidden Architecture of the Tumor Microenvironment. | [MED:43130434](https://europepmc.org/article/MED/43130434) | [10.1158/0008-5472.can-26-2170](https://doi.org/10.1158/0008-5472.can-26-2170) | 2026-12-03 |
 | 2026-12-02 | Morphodynamic domains enable integration of live morphometrics and spatial transcriptomics. | [MED:43109556](https://europepmc.org/article/MED/43109556) | [10.1016/j.celrep.2026.118285](https://doi.org/10.1016/j.celrep.2026.118285) | 2026-11-30 |
