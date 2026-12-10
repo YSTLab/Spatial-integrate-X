@@ -7,16 +7,14 @@ This catalogue tracks publicly indexed papers on spatial omics integration metho
 - [Integration methods](integrate_methods/README.md) — 87 records · [CSV](integrate_methods/methods.csv)
 - [Integration benchmarking](integrate_benchmarking/README.md) — 20 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-09)
+## Today's additions (2026-12-10)
 
-| Date added | Catalogue | Publication | Source | DOI | Published |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-09 | Methods | CrossBranch: cross-domain cell-type deconvolution with dual-branch representation learning. | [MED:43150036](https://europepmc.org/article/MED/43150036) | [10.1186/s12864-026-13360-z](https://doi.org/10.1186/s12864-026-13360-z) | 2026-09-17 |
+No new publications were added today.
 
-Last updated: 2026-12-09 UTC
+Last updated: 2026-12-10 UTC
 
 ## Run log
 
-- 2026-12-09 — 1 record added (Methods: 1, Benchmarking: 0).
+- 2026-12-10 — 0 records added (Methods: 0, Benchmarking: 0).
 
 [Full update log](UPDATE_LOG.md)
