@@ -106,3 +106,4 @@ dedup_key	date_added	catalogue_file	publication	url
 10.1038/s42256-026-01328-3	2026-12-04	integrate_benchmarking/benchmarks.csv	Multimodal cell foundation models require synergistic integration beyond alignment.	https://europepmc.org/article/MED/43106873
 10.1186/s12859-026-06649-z	2026-12-05	integrate_methods/methods.csv	Systems-level modeling of cell migration using spatially-resolved single-cell data.	https://europepmc.org/article/MED/43133191
 10.1186/s12864-026-13360-z	2026-12-09	integrate_methods/methods.csv	CrossBranch: cross-domain cell-type deconvolution with dual-branch representation learning.	https://europepmc.org/article/MED/43150036
+10.1186/s12864-026-13360-z	2026-12-11	integrate_benchmarking/benchmarks.csv	CrossBranch: cross-domain cell-type deconvolution with dual-branch representation learning.	https://europepmc.org/article/MED/43150036

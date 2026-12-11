@@ -2,6 +2,15 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-11
+
+- Methods: 0 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Benchmarking | [CrossBranch: cross-domain cell-type deconvolution with dual-branch representation learning.](https://europepmc.org/article/MED/43150036) |
+
 ## 2026-12-10
 
 - Methods: 0 records added.
