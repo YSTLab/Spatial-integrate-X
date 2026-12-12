@@ -2,6 +2,11 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-12
+
+- Methods: 0 records added.
+- Benchmarking: 0 records added.
+
 ## 2026-12-11
 
 - Methods: 0 records added.
