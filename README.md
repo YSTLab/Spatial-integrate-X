@@ -8,10 +8,10 @@ Each record is described with the framework of our Review of spatial omics data 
 
 | Regime | What the integrated datasets share | Methods |
 | --- | --- | --- |
-| horizontal | molecular features, measured in different sections | 58 |
-| vertical | cells or spots, co-profiled for several modalities | 27 |
-| mosaic | part of their features or modalities | 10 |
-| diagonal | neither; they are linked by histology, geometry or prior knowledge | 12 |
+| spatial horizontal | molecular features, measured in different sections | 58 |
+| spatial vertical | cells or spots, co-profiled for several modalities | 27 |
+| spatial mosaic | part of their features or modalities | 10 |
+| spatial diagonal | neither; they are linked by histology, geometry or prior knowledge | 12 |
 | partial fit | data are combined, but a regime's conditions hold only in part | 8 |
 | outside | none of the four regimes describes the setting | 1 |
 
