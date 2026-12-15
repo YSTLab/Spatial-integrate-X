@@ -8,13 +8,16 @@ A method that supports several regimes is counted under each of them.
 | --- | --- | --- | --- |
 | horizontal | 58 | 51 | 7 |
 | vertical | 27 | 24 | 3 |
-| mosaic | 10 | 10 | 0 |
+| mosaic | 11 | 10 | 1 |
 | diagonal | 12 | 9 | 3 |
-| partial fit to a regime | 8 | 0 | 8 |
+| partial fit to a regime | 10 | 0 | 10 |
 | outside the four regimes | 1 | 0 | 1 |
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-15 | MetaboCast | MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability | mosaic | imputation | other (per-ion uncertainty intervals); other (per-ion reliability tiers) | spot | paired training reference; histology image | tracker | [PPR:PPR1391857](https://europepmc.org/article/PPR/PPR1391857) | [10.21203/rs.3.rs-11851042/v1](https://doi.org/10.21203/rs.3.rs-11851042/v1) | 2026-12-14 |
+| 2026-12-15 | SAM-T | Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems. | vertical; horizontal (partial) | multimodal fusion | other (stiffness-associated cell-state programs) | cell | histology image; scRNA-seq reference; other (atomic force microscopy stiffness measurements) | tracker | [MED:43152757](https://europepmc.org/article/MED/43152757) | [10.1158/0008-5472.can-25-1550](https://doi.org/10.1158/0008-5472.can-25-1550) | 2026-12-08 |
+| 2026-12-15 | SpeF-Phixer | Spatially extended Flow Phixer (SpeF-Phixer): A spatially extended <i>ϕ</i>-mixing framework for spatial regulatory motif discovery in reconstructed gene fields. | diagonal (partial) | imputation | other (directional three-gene regulatory motifs) | cell | histology image; scRNA-seq reference | tracker | [MED:43182367](https://europepmc.org/article/MED/43182367) | [10.1016/j.jpi.2026.100752](https://doi.org/10.1016/j.jpi.2026.100752) | 2026-11-05 |
 | 2026-12-13 | MAISE | Alignment-aware spatial inference of differential expression across tissue sections with MAISE | horizontal | registration and reconstruction | other (spatially resolved differential expression) | cell; spot | other (cell-type composition as a covariate) | tracker | [PPR:PPR1391230](https://europepmc.org/article/PPR/PPR1391230) | [10.64898/2026.12.09.772618](https://doi.org/10.64898/2026.12.09.772618) | 2026-12-12 |
 | 2026-12-13 | SpatialFuser | SpatialFuser: a unified framework for integrative analysis of unpaired spatial multi-omics data. | diagonal | correspondence | harmonization | not stated | none | tracker | [MED:43172549](https://europepmc.org/article/MED/43172549) | [10.1016/j.jgg.2026.12.003](https://doi.org/10.1016/j.jgg.2026.12.003) | 2026-12-11 |
 | 2026-12-13 | SpaRMA | SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention. | horizontal | harmonization | other (spatial domain identification) | spot | none | tracker | [MED:43177428](https://europepmc.org/article/MED/43177428) | [10.3390/biology15232241](https://doi.org/10.3390/biology15232241) | 2026-12-02 |
@@ -113,6 +116,8 @@ A method that supports several regimes is counted under each of them.
 
 | Method | Fit | Setting |
 | --- | --- | --- |
+| SAM-T | partial | SAM-T links local tissue stiffness and histology to spatially resolved cell states using spatial transcriptomics and single-nucleus RNA sequencing from the same tumor. |
+| SpeF-Phixer | partial | The method maps expression from dissociated scRNA-seq profiles onto cell distributions from immunostained tissue images, making diagonal the nearest regime because the inputs lack paired cells and a stated shared feature panel. |
 | CrossBranch | partial | General deconvolution with a single-cell reference; spatial transcriptomics is one of several kinds of target data, so only one input is a spatial omics dataset. |
 | Cell migration framework | partial | Each time point is deconvolved with a single-cell reference and the time points are then compared; the spatial datasets are not modelled jointly. |
 | DiSCoTME | partial | A histology image is fused with the transcriptomic dataset of the same section; the image is not an omics dataset. |

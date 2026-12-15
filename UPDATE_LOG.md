@@ -2,6 +2,18 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-15
+
+- Methods: 3 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems.](https://europepmc.org/article/MED/43152757) |
+| Methods | [MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability](https://europepmc.org/article/PPR/PPR1391857) |
+| Methods | [Spatially extended Flow Phixer (SpeF-Phixer): A spatially extended &lt;i&gt;ϕ&lt;/i&gt;-mixing framework for spatial regulatory motif discovery in reconstructed gene fields.](https://europepmc.org/article/MED/43182367) |
+| Benchmarking | [MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability](https://europepmc.org/article/PPR/PPR1391857) |
+
 ## 2026-12-14
 
 - Methods: 0 records added.
