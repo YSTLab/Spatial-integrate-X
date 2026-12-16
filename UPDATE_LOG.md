@@ -2,6 +2,16 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-16
+
+- Methods: 1 record added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics.](https://europepmc.org/article/MED/43188266) |
+| Benchmarking | [SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention.](https://europepmc.org/article/MED/43177428) |
+
 ## 2026-12-15
 
 - Methods: 3 records added.

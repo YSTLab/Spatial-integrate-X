@@ -5,12 +5,13 @@ Each record states the kind of evidence, the regimes it covers and the outputs i
 | Kind of evidence | Records |
 | --- | --- |
 | independent benchmark | 12 |
-| method-developer comparison | 10 |
+| method-developer comparison | 11 |
 | other (method study) | 1 |
 | other (community challenge) | 1 |
 
 | Date added | Publication | Kind of evidence | Regime | Outputs evaluated | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-16 | SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention. | method-developer comparison | horizontal | harmonization | tracker | [MED:43177428](https://europepmc.org/article/MED/43177428) | [10.3390/biology15232241](https://doi.org/10.3390/biology15232241) | 2026-12-02 |
 | 2026-12-15 | MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability | method-developer comparison | mosaic | imputation | tracker | [PPR:PPR1391857](https://europepmc.org/article/PPR/PPR1391857) | [10.21203/rs.3.rs-11851042/v1](https://doi.org/10.21203/rs.3.rs-11851042/v1) | 2026-12-14 |
 | 2026-12-13 | Benchmarking computational methods for spatial multi-omics integration | independent benchmark | vertical | multimodal fusion | tracker | [PPR:PPR1390876](https://europepmc.org/article/PPR/PPR1390876) | [10.64898/2026.12.10.772854](https://doi.org/10.64898/2026.12.10.772854) | 2026-12-11 |
 | 2026-12-13 | DVCAlign: A Dual-View Graph Alignment Framework for Spatial Transcriptomics Data | method-developer comparison | horizontal | correspondence; harmonization | tracker | [PMC:PMC13857919](https://europepmc.org/article/PMC/PMC13857919) | — | 2026-11-28 |
