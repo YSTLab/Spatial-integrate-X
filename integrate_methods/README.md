@@ -10,11 +10,12 @@ A method that supports several regimes is counted under each of them.
 | vertical | 27 | 24 | 3 |
 | mosaic | 11 | 10 | 1 |
 | diagonal | 12 | 9 | 3 |
-| partial fit to a regime | 11 | 0 | 11 |
+| partial fit to a regime | 12 | 0 | 12 |
 | outside the four regimes | 1 | 0 | 1 |
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-17 | MorEST | Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes | horizontal; vertical (partial) | imputation | other (cell-type localization); other (spatial niches); other (marker-gene programs); other (cell-cell communication) | spot | histology image; scRNA-seq reference | tracker | [PPR:PPR1395955](https://europepmc.org/article/PPR/PPR1395955) | [10.64898/2026.12.15.774075](https://doi.org/10.64898/2026.12.15.774075) | 2026-12-16 |
 | 2026-12-16 | SCmapST | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | horizontal (partial) | correspondence | other (tissue topology reconstruction); other (spatial co-localization patterns); other (location-dependent neuronal heterogeneity); other (spatial cell-type distributions) | not stated | scRNA-seq reference | tracker | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
 | 2026-12-15 | MetaboCast | MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability | mosaic | imputation | other (per-ion uncertainty intervals); other (per-ion reliability tiers) | spot | paired training reference; histology image | tracker | [PPR:PPR1391857](https://europepmc.org/article/PPR/PPR1391857) | [10.21203/rs.3.rs-11851042/v1](https://doi.org/10.21203/rs.3.rs-11851042/v1) | 2026-12-14 |
 | 2026-12-15 | SAM-T | Integrated Spatial Analysis of Atomic Force Microscopy and Transcriptomics Dissects Biophysical Properties of Tumor Ecosystems. | vertical; horizontal (partial) | multimodal fusion | other (stiffness-associated cell-state programs) | cell | histology image; scRNA-seq reference; other (atomic force microscopy stiffness measurements) | tracker | [MED:43152757](https://europepmc.org/article/MED/43152757) | [10.1158/0008-5472.can-25-1550](https://doi.org/10.1158/0008-5472.can-25-1550) | 2026-12-08 |
@@ -117,6 +118,7 @@ A method that supports several regimes is counted under each of them.
 
 | Method | Fit | Setting |
 | --- | --- | --- |
+| MorEST | partial | MorEST combines spot-level spatial expression with a single-cell expression reference and an H&E image of the same section to infer cell-level expression across the slide. |
 | SCmapST | partial | SCmapST uses seeded matches to map cells from a dissociated scRNA-seq reference to locations in a spatial transcriptomics dataset. |
 | SAM-T | partial | SAM-T links local tissue stiffness and histology to spatially resolved cell states using spatial transcriptomics and single-nucleus RNA sequencing from the same tumor. |
 | SpeF-Phixer | partial | The method maps expression from dissociated scRNA-seq profiles onto cell distributions from immunostained tissue images, making diagonal the nearest regime because the inputs lack paired cells and a stated shared feature panel. |

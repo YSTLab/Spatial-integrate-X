@@ -14,28 +14,28 @@ Each record is described with the framework of our Review of spatial omics data 
 | spatial vertical | cells or spots, co-profiled for several modalities | 27 |
 | spatial mosaic | part of their features or modalities | 11 |
 | spatial diagonal | neither; they are linked by histology, geometry or prior knowledge | 12 |
-| partial fit | data are combined, but a regime's conditions hold only in part | 11 |
+| partial fit | data are combined, but a regime's conditions hold only in part | 12 |
 | outside | none of the four regimes describes the setting | 1 |
 
-A method that supports several regimes is counted under each. Of the 97 methods, 72 were classified by the authors of the Review from the full publications, and 25 were classified by the daily update from the abstract and are provisional.
+A method that supports several regimes is counted under each. Of the 98 methods, 72 were classified by the authors of the Review from the full publications, and 26 were classified by the daily update from the abstract and are provisional.
 
 ## File index
 
-- [Integration methods](integrate_methods/README.md) — 97 records · [CSV](integrate_methods/methods.csv)
+- [Integration methods](integrate_methods/README.md) — 98 records · [CSV](integrate_methods/methods.csv)
 - [Classification rules](CLASSIFICATION.md)
-- [Integration benchmarking](integrate_benchmarking/README.md) — 25 records · [CSV](integrate_benchmarking/benchmarks.csv)
+- [Integration benchmarking](integrate_benchmarking/README.md) — 26 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-16)
+## Today's additions (2026-12-17)
 
 | Date added | Catalogue | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-16 | Methods | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
-| 2026-12-16 | Benchmarking | SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention. | [MED:43177428](https://europepmc.org/article/MED/43177428) | [10.3390/biology15232241](https://doi.org/10.3390/biology15232241) | 2026-12-02 |
+| 2026-12-17 | Methods | Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes | [PPR:PPR1395955](https://europepmc.org/article/PPR/PPR1395955) | [10.64898/2026.12.15.774075](https://doi.org/10.64898/2026.12.15.774075) | 2026-12-16 |
+| 2026-12-17 | Benchmarking | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
 
-Last updated: 2026-12-16 UTC
+Last updated: 2026-12-17 UTC
 
 ## Run log
 
-- 2026-12-16 — 2 records added (Methods: 1, Benchmarking: 1).
+- 2026-12-17 — 2 records added (Methods: 1, Benchmarking: 1).
 
 [Full update log](UPDATE_LOG.md)
