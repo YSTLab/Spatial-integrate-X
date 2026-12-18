@@ -25,17 +25,14 @@ A method that supports several regimes is counted under each. Of the 98 methods,
 - [Classification rules](CLASSIFICATION.md)
 - [Integration benchmarking](integrate_benchmarking/README.md) — 26 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-17)
+## Today's additions (2026-12-18)
 
-| Date added | Catalogue | Publication | Source | DOI | Published |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-17 | Methods | Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes | [PPR:PPR1395955](https://europepmc.org/article/PPR/PPR1395955) | [10.64898/2026.12.15.774075](https://doi.org/10.64898/2026.12.15.774075) | 2026-12-16 |
-| 2026-12-17 | Benchmarking | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
+No new publications were added today.
 
-Last updated: 2026-12-17 UTC
+Last updated: 2026-12-18 UTC
 
 ## Run log
 
-- 2026-12-17 — 2 records added (Methods: 1, Benchmarking: 1).
+- 2026-12-18 — 0 records added (Methods: 0, Benchmarking: 0).
 
 [Full update log](UPDATE_LOG.md)
