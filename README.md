@@ -25,14 +25,14 @@ A method that supports several regimes is counted under each. Of the 98 methods,
 - [Classification rules](CLASSIFICATION.md)
 - [Integration benchmarking](integrate_benchmarking/README.md) — 26 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-20)
+## Today's additions (2026-12-21)
 
 No new publications were added today.
 
-Last updated: 2026-12-20 UTC
+Last updated: 2026-12-21 UTC
 
 ## Run log
 
-- 2026-12-20 — 0 records added (Methods: 0, Benchmarking: 0).
+- 2026-12-21 — 0 records added (Methods: 0, Benchmarking: 0).
 
 [Full update log](UPDATE_LOG.md)
