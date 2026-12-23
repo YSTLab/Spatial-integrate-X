@@ -123,3 +123,6 @@ pmc:pmc13857919	2026-12-13	integrate_benchmarking/benchmarks.csv	DVCAlign: A Dua
 10.3390/biology15232241	2026-12-16	integrate_benchmarking/benchmarks.csv	SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention.	https://europepmc.org/article/MED/43177428
 10.64898/2026.12.15.774075	2026-12-17	integrate_methods/methods.csv	Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes	https://europepmc.org/article/PPR/PPR1395955
 10.1186/s13073-026-01778-9	2026-12-17	integrate_benchmarking/benchmarks.csv	SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics.	https://europepmc.org/article/MED/43188266
+10.1002/advs.79097	2026-12-23	integrate_methods/methods.csv	Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.	https://europepmc.org/article/MED/43218273
+10.1038/s41592-026-03322-4	2026-12-23	integrate_methods/methods.csv	An agentic AI spatial molecular foundation model of the brain.	https://europepmc.org/article/MED/43224071
+10.1002/advs.79097	2026-12-23	integrate_benchmarking/benchmarks.csv	Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.	https://europepmc.org/article/MED/43218273

@@ -2,6 +2,17 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-23
+
+- Methods: 2 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [An agentic AI spatial molecular foundation model of the brain.](https://europepmc.org/article/MED/43224071) |
+| Methods | [Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.](https://europepmc.org/article/MED/43218273) |
+| Benchmarking | [Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.](https://europepmc.org/article/MED/43218273) |
+
 ## 2026-12-22
 
 - Methods: 0 records added.

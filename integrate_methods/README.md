@@ -6,7 +6,7 @@ A method that supports several regimes is counted under each of them.
 
 | Regime | Records | Classified in the Review | Classified by the daily update |
 | --- | --- | --- | --- |
-| horizontal | 58 | 51 | 7 |
+| horizontal | 60 | 51 | 9 |
 | vertical | 27 | 24 | 3 |
 | mosaic | 11 | 10 | 1 |
 | diagonal | 12 | 9 | 3 |
@@ -15,6 +15,8 @@ A method that supports several regimes is counted under each of them.
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | FuseMap | An agentic AI spatial molecular foundation model of the brain. | horizontal | harmonization | other (cell-type and brain-region annotation harmonization); imputation; other (targeted gene-panel selection); other (mapping new datasets) | cell; spot | none | tracker | [MED:43224071](https://europepmc.org/article/MED/43224071) | [10.1038/s41592-026-03322-4](https://doi.org/10.1038/s41592-026-03322-4) | 2026-12-21 |
+| 2026-12-23 | PRIME | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | horizontal | harmonization | other (drug-target relationships) | not stated | none | tracker | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
 | 2026-12-17 | MorEST | Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes | horizontal; vertical (partial) | imputation | other (cell-type localization); other (spatial niches); other (marker-gene programs); other (cell-cell communication) | spot | histology image; scRNA-seq reference | tracker | [PPR:PPR1395955](https://europepmc.org/article/PPR/PPR1395955) | [10.64898/2026.12.15.774075](https://doi.org/10.64898/2026.12.15.774075) | 2026-12-16 |
 | 2026-12-16 | SCmapST | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | horizontal (partial) | correspondence | other (tissue topology reconstruction); other (spatial co-localization patterns); other (location-dependent neuronal heterogeneity); other (spatial cell-type distributions) | not stated | scRNA-seq reference | tracker | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
 | 2026-12-15 | MetaboCast | MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability | mosaic | imputation | other (per-ion uncertainty intervals); other (per-ion reliability tiers) | spot | paired training reference; histology image | tracker | [PPR:PPR1391857](https://europepmc.org/article/PPR/PPR1391857) | [10.21203/rs.3.rs-11851042/v1](https://doi.org/10.21203/rs.3.rs-11851042/v1) | 2026-12-14 |

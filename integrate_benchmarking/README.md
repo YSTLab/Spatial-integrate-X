@@ -4,13 +4,14 @@ Each record states the kind of evidence, the regimes it covers and the outputs i
 
 | Kind of evidence | Records |
 | --- | --- |
+| method-developer comparison | 13 |
 | independent benchmark | 12 |
-| method-developer comparison | 12 |
 | other (method study) | 1 |
 | other (community challenge) | 1 |
 
 | Date added | Publication | Kind of evidence | Regime | Outputs evaluated | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-23 | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | method-developer comparison | horizontal | harmonization | tracker | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
 | 2026-12-17 | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | method-developer comparison | horizontal (partial) | correspondence | tracker | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
 | 2026-12-16 | SpaRMA: Robust Multi-Slice Spatial Transcriptomics Integration via Masked Reconstruction and Multi-Positive Attention. | method-developer comparison | horizontal | harmonization | tracker | [MED:43177428](https://europepmc.org/article/MED/43177428) | [10.3390/biology15232241](https://doi.org/10.3390/biology15232241) | 2026-12-02 |
 | 2026-12-15 | MetaboCast: predicting spatial metabolite maps from spatial transcriptomics with per-ion reliability | method-developer comparison | mosaic | imputation | tracker | [PPR:PPR1391857](https://europepmc.org/article/PPR/PPR1391857) | [10.21203/rs.3.rs-11851042/v1](https://doi.org/10.21203/rs.3.rs-11851042/v1) | 2026-12-14 |
