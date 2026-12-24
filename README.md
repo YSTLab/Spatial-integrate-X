@@ -25,18 +25,14 @@ A method that supports several regimes is counted under each. Of the 100 methods
 - [Classification rules](CLASSIFICATION.md)
 - [Integration benchmarking](integrate_benchmarking/README.md) — 27 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-23)
+## Today's additions (2026-12-24)
 
-| Date added | Catalogue | Publication | Source | DOI | Published |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-23 | Methods | An agentic AI spatial molecular foundation model of the brain. | [MED:43224071](https://europepmc.org/article/MED/43224071) | [10.1038/s41592-026-03322-4](https://doi.org/10.1038/s41592-026-03322-4) | 2026-12-21 |
-| 2026-12-23 | Methods | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
-| 2026-12-23 | Benchmarking | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
+No new publications were added today.
 
-Last updated: 2026-12-23 UTC
+Last updated: 2026-12-24 UTC
 
 ## Run log
 
-- 2026-12-23 — 3 records added (Methods: 2, Benchmarking: 1).
+- 2026-12-24 — 0 records added (Methods: 0, Benchmarking: 0).
 
 [Full update log](UPDATE_LOG.md)
