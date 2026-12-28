@@ -6,7 +6,7 @@ A method that supports several regimes is counted under each of them.
 
 | Regime | Records | Classified in the Review | Classified by the daily update |
 | --- | --- | --- | --- |
-| horizontal | 60 | 51 | 9 |
+| horizontal | 61 | 51 | 10 |
 | vertical | 27 | 24 | 3 |
 | mosaic | 11 | 10 | 1 |
 | diagonal | 12 | 9 | 3 |
@@ -15,6 +15,7 @@ A method that supports several regimes is counted under each of them.
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-28 | STIMA | STIMA: An R Package for Image-based Spatial Transcriptomics Alignment. | horizontal | registration and reconstruction | — | spot | histology image | tracker | [MED:43242742](https://europepmc.org/article/MED/43242742) | [10.1093/gpbjnl/qzag127](https://doi.org/10.1093/gpbjnl/qzag127) | 2026-12-26 |
 | 2026-12-23 | FuseMap | An agentic AI spatial molecular foundation model of the brain. | horizontal | harmonization | other (cell-type and brain-region annotation harmonization); imputation; other (targeted gene-panel selection); other (mapping new datasets) | cell; spot | none | tracker | [MED:43224071](https://europepmc.org/article/MED/43224071) | [10.1038/s41592-026-03322-4](https://doi.org/10.1038/s41592-026-03322-4) | 2026-12-21 |
 | 2026-12-23 | PRIME | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | horizontal | harmonization | other (drug-target relationships) | not stated | none | tracker | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
 | 2026-12-17 | MorEST | Morphology-enhanced whole-slide reconstruction of cell-resolved spatial transcriptomes | horizontal; vertical (partial) | imputation | other (cell-type localization); other (spatial niches); other (marker-gene programs); other (cell-cell communication) | spot | histology image; scRNA-seq reference | tracker | [PPR:PPR1395955](https://europepmc.org/article/PPR/PPR1395955) | [10.64898/2026.12.15.774075](https://doi.org/10.64898/2026.12.15.774075) | 2026-12-16 |

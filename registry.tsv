@@ -126,3 +126,5 @@ pmc:pmc13857919	2026-12-13	integrate_benchmarking/benchmarks.csv	DVCAlign: A Dua
 10.1002/advs.79097	2026-12-23	integrate_methods/methods.csv	Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.	https://europepmc.org/article/MED/43218273
 10.1038/s41592-026-03322-4	2026-12-23	integrate_methods/methods.csv	An agentic AI spatial molecular foundation model of the brain.	https://europepmc.org/article/MED/43224071
 10.1002/advs.79097	2026-12-23	integrate_benchmarking/benchmarks.csv	Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME.	https://europepmc.org/article/MED/43218273
+10.1093/gpbjnl/qzag127	2026-12-28	integrate_methods/methods.csv	STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.	https://europepmc.org/article/MED/43242742
+10.1093/gpbjnl/qzag127	2026-12-28	integrate_benchmarking/benchmarks.csv	STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.	https://europepmc.org/article/MED/43242742

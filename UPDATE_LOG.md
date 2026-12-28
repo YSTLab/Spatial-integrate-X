@@ -2,6 +2,16 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-28
+
+- Methods: 1 record added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.](https://europepmc.org/article/MED/43242742) |
+| Benchmarking | [STIMA: An R Package for Image-based Spatial Transcriptomics Alignment.](https://europepmc.org/article/MED/43242742) |
+
 ## 2026-12-27
 
 - Methods: 0 records added.
