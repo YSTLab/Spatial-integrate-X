@@ -25,17 +25,14 @@ A method that supports several regimes is counted under each. Of the 101 methods
 - [Classification rules](CLASSIFICATION.md)
 - [Integration benchmarking](integrate_benchmarking/README.md) — 28 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-28)
+## Today's additions (2026-12-29)
 
-| Date added | Catalogue | Publication | Source | DOI | Published |
-| --- | --- | --- | --- | --- | --- |
-| 2026-12-28 | Methods | STIMA: An R Package for Image-based Spatial Transcriptomics Alignment. | [MED:43242742](https://europepmc.org/article/MED/43242742) | [10.1093/gpbjnl/qzag127](https://doi.org/10.1093/gpbjnl/qzag127) | 2026-12-26 |
-| 2026-12-28 | Benchmarking | STIMA: An R Package for Image-based Spatial Transcriptomics Alignment. | [MED:43242742](https://europepmc.org/article/MED/43242742) | [10.1093/gpbjnl/qzag127](https://doi.org/10.1093/gpbjnl/qzag127) | 2026-12-26 |
+No new publications were added today.
 
-Last updated: 2026-12-28 UTC
+Last updated: 2026-12-29 UTC
 
 ## Run log
 
-- 2026-12-28 — 2 records added (Methods: 1, Benchmarking: 1).
+- 2026-12-29 — 0 records added (Methods: 0, Benchmarking: 0).
 
 [Full update log](UPDATE_LOG.md)
