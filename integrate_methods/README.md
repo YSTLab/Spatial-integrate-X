@@ -6,15 +6,18 @@ A method that supports several regimes is counted under each of them.
 
 | Regime | Records | Classified in the Review | Classified by the daily update |
 | --- | --- | --- | --- |
-| horizontal | 61 | 51 | 10 |
+| horizontal | 62 | 51 | 11 |
 | vertical | 27 | 24 | 3 |
 | mosaic | 11 | 10 | 1 |
 | diagonal | 12 | 9 | 3 |
-| partial fit to a regime | 12 | 0 | 12 |
+| partial fit to a regime | 14 | 0 | 14 |
 | outside the four regimes | 1 | 0 | 1 |
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2026-12-30 | stGPTNet | stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics. | horizontal (partial) | other (spatial annotation transfer) | other (spatial domains) | not stated | other (pretrained transcriptomic foundation models); other (spatial domain labels) | tracker | [MED:43245065](https://europepmc.org/article/MED/43245065) | [10.1093/bioinformatics/btag954](https://doi.org/10.1093/bioinformatics/btag954) | 2026-12-28 |
+| 2026-12-30 | MSImage2Vec | Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging. | horizontal | harmonization | other (cross-sample molecular image clustering); other (spatial similarity search); other (biological group comparisons); other (multimodal molecular networks) | not stated | none | tracker | [MED:43244903](https://europepmc.org/article/MED/43244903) | [10.1021/acs.analchem.6c06181](https://doi.org/10.1021/acs.analchem.6c06181) | 2026-12-28 |
+| 2026-12-30 | not stated | Integrating Nuclear Graph Interaction Features and Foundation Model's Embeddings in Histopathological Images: Regularized Association Analysis with Spatial Gene Expression. | vertical (partial) | other (morphology–gene expression associations) | — | not stated | histology image | tracker | [MED:43232289](https://europepmc.org/article/MED/43232289) | [10.1109/embc60369.2026.11836611](https://doi.org/10.1109/embc60369.2026.11836611) | 2026-07-01 |
 | 2026-12-28 | STIMA | STIMA: An R Package for Image-based Spatial Transcriptomics Alignment. | horizontal | registration and reconstruction | — | spot | histology image | tracker | [MED:43242742](https://europepmc.org/article/MED/43242742) | [10.1093/gpbjnl/qzag127](https://doi.org/10.1093/gpbjnl/qzag127) | 2026-12-26 |
 | 2026-12-23 | FuseMap | An agentic AI spatial molecular foundation model of the brain. | horizontal | harmonization | other (cell-type and brain-region annotation harmonization); imputation; other (targeted gene-panel selection); other (mapping new datasets) | cell; spot | none | tracker | [MED:43224071](https://europepmc.org/article/MED/43224071) | [10.1038/s41592-026-03322-4](https://doi.org/10.1038/s41592-026-03322-4) | 2026-12-21 |
 | 2026-12-23 | PRIME | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | horizontal | harmonization | other (drug-target relationships) | not stated | none | tracker | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
@@ -121,6 +124,8 @@ A method that supports several regimes is counted under each of them.
 
 | Method | Fit | Setting |
 | --- | --- | --- |
+| stGPTNet | partial | stGPTNet transfers spatial domain labels from annotated spatial transcriptomics datasets to target datasets across samples and platforms, with joint modeling of source and target unspecified. |
+| not stated | partial | The study relates morphological features from H&E images to spatial gene expression in the corresponding tissue. |
 | MorEST | partial | MorEST combines spot-level spatial expression with a single-cell expression reference and an H&E image of the same section to infer cell-level expression across the slide. |
 | SCmapST | partial | SCmapST uses seeded matches to map cells from a dissociated scRNA-seq reference to locations in a spatial transcriptomics dataset. |
 | SAM-T | partial | SAM-T links local tissue stiffness and histology to spatially resolved cell states using spatial transcriptomics and single-nucleus RNA sequencing from the same tumor. |

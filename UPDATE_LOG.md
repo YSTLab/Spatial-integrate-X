@@ -2,6 +2,17 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-30
+
+- Methods: 3 records added.
+- Benchmarking: 0 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Integrating Nuclear Graph Interaction Features and Foundation Model's Embeddings in Histopathological Images: Regularized Association Analysis with Spatial Gene Expression.](https://europepmc.org/article/MED/43232289) |
+| Methods | [Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging.](https://europepmc.org/article/MED/43244903) |
+| Methods | [stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics.](https://europepmc.org/article/MED/43245065) |
+
 ## 2026-12-29
 
 - Methods: 0 records added.
