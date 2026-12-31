@@ -2,6 +2,15 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2026-12-31
+
+- Methods: 1 record added.
+- Benchmarking: 0 records added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics](https://europepmc.org/article/PPR/PPR1404601) |
+
 ## 2026-12-30
 
 - Methods: 3 records added.
