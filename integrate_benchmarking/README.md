@@ -4,13 +4,14 @@ Each record states the kind of evidence, the regimes it covers and the outputs i
 
 | Kind of evidence | Records |
 | --- | --- |
-| method-developer comparison | 14 |
+| method-developer comparison | 15 |
 | independent benchmark | 12 |
 | other (method study) | 1 |
 | other (community challenge) | 1 |
 
 | Date added | Publication | Kind of evidence | Regime | Outputs evaluated | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment. | method-developer comparison | horizontal (partial) | registration and reconstruction | tracker | [MED:43257819](https://europepmc.org/article/MED/43257819) | [10.1371/journal.pcbi.1015026](https://doi.org/10.1371/journal.pcbi.1015026) | 2026-12-30 |
 | 2026-12-28 | STIMA: An R Package for Image-based Spatial Transcriptomics Alignment. | method-developer comparison | horizontal | registration and reconstruction | tracker | [MED:43242742](https://europepmc.org/article/MED/43242742) | [10.1093/gpbjnl/qzag127](https://doi.org/10.1093/gpbjnl/qzag127) | 2026-12-26 |
 | 2026-12-23 | Atlas-Level Single-Cell and Spatial Transcriptomics Data Integration via PRIME. | method-developer comparison | horizontal | harmonization | tracker | [MED:43218273](https://europepmc.org/article/MED/43218273) | [10.1002/advs.79097](https://doi.org/10.1002/advs.79097) | 2026-12-20 |
 | 2026-12-17 | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | method-developer comparison | horizontal (partial) | correspondence | tracker | [MED:43188266](https://europepmc.org/article/MED/43188266) | [10.1186/s13073-026-01778-9](https://doi.org/10.1186/s13073-026-01778-9) | 2026-09-23 |
@@ -44,6 +45,7 @@ Each record states the kind of evidence, the regimes it covers and the outputs i
 
 | Publication | Note |
 | --- | --- |
+| SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment. | SPIC predicts coordinates for dissociated single cells by aligning their expression profiles with a spatial transcriptomics reference. |
 | SCmapST enables single-cell spatial reconstruction by seeded matches-driven integration of single-cell and spatial transcriptomics. | SCmapST maps cells from a dissociated scRNA-seq reference to locations in spatial transcriptomics data using shared gene expression. |
 | DVCAlign: A Dual-View Graph Alignment Framework for Spatial Transcriptomics Data | Comparison reported in the DVCAlign method paper. |
 | CrossBranch: cross-domain cell-type deconvolution with dual-branch representation learning. | Comparison reported in the CrossBranch method paper; only one input is a spatial omics dataset. |

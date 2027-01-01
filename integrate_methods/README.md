@@ -6,15 +6,21 @@ A method that supports several regimes is counted under each of them.
 
 | Regime | Records | Classified in the Review | Classified by the daily update |
 | --- | --- | --- | --- |
-| horizontal | 62 | 51 | 11 |
-| vertical | 27 | 24 | 3 |
-| mosaic | 11 | 10 | 1 |
+| horizontal | 64 | 51 | 13 |
+| vertical | 28 | 24 | 4 |
+| mosaic | 12 | 10 | 2 |
 | diagonal | 12 | 9 | 3 |
-| partial fit to a regime | 15 | 0 | 15 |
+| partial fit to a regime | 18 | 0 | 18 |
 | outside the four regimes | 1 | 0 | 1 |
 
 | Date added | Method | Publication | Regime | Main output | Other outputs | Data resolution | Extra input | Classified by | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 2027-01-01 | EMMA | An energy-based model of transcript interactions reveals multiscale tissue architecture | horizontal (partial) | harmonization | other (multiscale tissue organization) | not stated | none | tracker | [PPR:PPR1407172](https://europepmc.org/article/PPR/PPR1407172) | [10.64898/2026.12.29.777394](https://doi.org/10.64898/2026.12.29.777394) | 2026-12-31 |
+| 2027-01-01 | SPIC | SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment. | horizontal (partial) | registration and reconstruction | other (spatial cell-state analysis) | not stated | scRNA-seq reference | tracker | [MED:43257819](https://europepmc.org/article/MED/43257819) | [10.1371/journal.pcbi.1015026](https://doi.org/10.1371/journal.pcbi.1015026) | 2026-12-30 |
+| 2027-01-01 | GRACE | GRACE: Spatial Domain Identification in Serial Sections via Spatial Expression Gradient Graph and Continual Learning | horizontal | other (spatial domain identification) | other (intercellular communication networks) | not stated | none | tracker | [PPR:PPR1406232](https://europepmc.org/article/PPR/PPR1406232) | [10.64898/2026.12.28.777211](https://doi.org/10.64898/2026.12.28.777211) | 2026-12-29 |
+| 2027-01-01 | SIGMA | Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA | vertical; mosaic | multimodal fusion | imputation; other (spatial domain identification) | spot | none | tracker | [PPR:PPR1406135](https://europepmc.org/article/PPR/PPR1406135) | [10.64898/2026.12.14.773525](https://doi.org/10.64898/2026.12.14.773525) | 2026-12-21 |
+| 2027-01-01 | RFCT | 3D Spatial Biology via Reference-Free Coordinate Transforms | horizontal (partial) | registration and reconstruction | — | not stated | histology image | tracker | [PPR:PPR1405849](https://europepmc.org/article/PPR/PPR1405849) | [10.64898/2026.12.14.774000](https://doi.org/10.64898/2026.12.14.774000) | 2026-12-21 |
+| 2027-01-01 | ComFlow | ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems | horizontal | registration and reconstruction | other (intercellular communication); other (intracellular signaling) | not stated | prior knowledge | tracker | [PPR:PPR1406202](https://europepmc.org/article/PPR/PPR1406202) | [10.64898/2026.12.18.775275](https://doi.org/10.64898/2026.12.18.775275) | 2026-12-21 |
 | 2026-12-31 | HistoRange | Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics | vertical (partial) | other (histology-guided ligand transport modeling) | other (ligand exposure–receptor expression association); other (effective signaling range bounds) | not stated | histology image | tracker | [PPR:PPR1404601](https://europepmc.org/article/PPR/PPR1404601) | [10.64898/2026.12.18.775199](https://doi.org/10.64898/2026.12.18.775199) | 2026-12-29 |
 | 2026-12-30 | stGPTNet | stGPTNet: fine-tuning foundation models enables transferable domains in spatial transcriptomics. | horizontal (partial) | other (spatial annotation transfer) | other (spatial domains) | not stated | other (pretrained transcriptomic foundation models); other (spatial domain labels) | tracker | [MED:43245065](https://europepmc.org/article/MED/43245065) | [10.1093/bioinformatics/btag954](https://doi.org/10.1093/bioinformatics/btag954) | 2026-12-28 |
 | 2026-12-30 | MSImage2Vec | Self-Supervised Learning of Molecular Image Representations for Cross-Sample and Multi-modal Integration in Mass Spectrometry Imaging. | horizontal | harmonization | other (cross-sample molecular image clustering); other (spatial similarity search); other (biological group comparisons); other (multimodal molecular networks) | not stated | none | tracker | [MED:43244903](https://europepmc.org/article/MED/43244903) | [10.1021/acs.analchem.6c06181](https://doi.org/10.1021/acs.analchem.6c06181) | 2026-12-28 |
@@ -125,6 +131,9 @@ A method that supports several regimes is counted under each of them.
 
 | Method | Fit | Setting |
 | --- | --- | --- |
+| EMMA | partial | EMMA relates sample representations through rotations, with a possible full fit if the samples are explicitly aligned in a shared space. |
+| SPIC | partial | SPIC predicts coordinates for dissociated single cells by aligning their expression profiles with a spatial transcriptomics reference. |
+| RFCT | partial | RFCT is applied to serial histology and spatial transcriptomics, with a possible full fit if multiple transcriptomic sections are registered together. |
 | HistoRange | partial | HistoRange uses a registered H&E image from the same section to model ligand diffusion for spatial transcriptomics. |
 | stGPTNet | partial | stGPTNet transfers spatial domain labels from annotated spatial transcriptomics datasets to target datasets across samples and platforms, with joint modeling of source and target unspecified. |
 | not stated | partial | The study relates morphological features from H&E images to spatial gene expression in the corresponding tissue. |

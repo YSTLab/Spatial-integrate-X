@@ -10,31 +10,37 @@ Each record is described with the framework of our Review of spatial omics data 
 
 | Regime | What the integrated datasets share | Methods |
 | --- | --- | --- |
-| spatial horizontal | molecular features, measured in different sections | 62 |
-| spatial vertical | cells or spots, co-profiled for several modalities | 27 |
-| spatial mosaic | part of their features or modalities | 11 |
+| spatial horizontal | molecular features, measured in different sections | 64 |
+| spatial vertical | cells or spots, co-profiled for several modalities | 28 |
+| spatial mosaic | part of their features or modalities | 12 |
 | spatial diagonal | neither; they are linked by histology, geometry or prior knowledge | 12 |
-| partial fit | data are combined, but a regime's conditions hold only in part | 15 |
+| partial fit | data are combined, but a regime's conditions hold only in part | 18 |
 | outside | none of the four regimes describes the setting | 1 |
 
-A method that supports several regimes is counted under each. Of the 105 methods, 72 were classified by the authors of the Review from the full publications, and 33 were classified by the daily update from the abstract and are provisional.
+A method that supports several regimes is counted under each. Of the 111 methods, 72 were classified by the authors of the Review from the full publications, and 39 were classified by the daily update from the abstract and are provisional.
 
 ## File index
 
-- [Integration methods](integrate_methods/README.md) — 105 records · [CSV](integrate_methods/methods.csv)
+- [Integration methods](integrate_methods/README.md) — 111 records · [CSV](integrate_methods/methods.csv)
 - [Classification rules](CLASSIFICATION.md)
-- [Integration benchmarking](integrate_benchmarking/README.md) — 28 records · [CSV](integrate_benchmarking/benchmarks.csv)
+- [Integration benchmarking](integrate_benchmarking/README.md) — 29 records · [CSV](integrate_benchmarking/benchmarks.csv)
 
-## Today's additions (2026-12-31)
+## Today's additions (2027-01-01)
 
 | Date added | Catalogue | Publication | Source | DOI | Published |
 | --- | --- | --- | --- | --- | --- |
-| 2026-12-31 | Methods | Histology-guided modeling of anisotropic diffusion and effective signaling range in spatial transcriptomics | [PPR:PPR1404601](https://europepmc.org/article/PPR/PPR1404601) | [10.64898/2026.12.18.775199](https://doi.org/10.64898/2026.12.18.775199) | 2026-12-29 |
+| 2027-01-01 | Methods | 3D Spatial Biology via Reference-Free Coordinate Transforms | [PPR:PPR1405849](https://europepmc.org/article/PPR/PPR1405849) | [10.64898/2026.12.14.774000](https://doi.org/10.64898/2026.12.14.774000) | 2026-12-21 |
+| 2027-01-01 | Methods | An energy-based model of transcript interactions reveals multiscale tissue architecture | [PPR:PPR1407172](https://europepmc.org/article/PPR/PPR1407172) | [10.64898/2026.12.29.777394](https://doi.org/10.64898/2026.12.29.777394) | 2026-12-31 |
+| 2027-01-01 | Methods | ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems | [PPR:PPR1406202](https://europepmc.org/article/PPR/PPR1406202) | [10.64898/2026.12.18.775275](https://doi.org/10.64898/2026.12.18.775275) | 2026-12-21 |
+| 2027-01-01 | Methods | GRACE: Spatial Domain Identification in Serial Sections via Spatial Expression Gradient Graph and Continual Learning | [PPR:PPR1406232](https://europepmc.org/article/PPR/PPR1406232) | [10.64898/2026.12.28.777211](https://doi.org/10.64898/2026.12.28.777211) | 2026-12-29 |
+| 2027-01-01 | Methods | Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA | [PPR:PPR1406135](https://europepmc.org/article/PPR/PPR1406135) | [10.64898/2026.12.14.773525](https://doi.org/10.64898/2026.12.14.773525) | 2026-12-21 |
+| 2027-01-01 | Methods | SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment. | [MED:43257819](https://europepmc.org/article/MED/43257819) | [10.1371/journal.pcbi.1015026](https://doi.org/10.1371/journal.pcbi.1015026) | 2026-12-30 |
+| 2027-01-01 | Benchmarking | SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment. | [MED:43257819](https://europepmc.org/article/MED/43257819) | [10.1371/journal.pcbi.1015026](https://doi.org/10.1371/journal.pcbi.1015026) | 2026-12-30 |
 
-Last updated: 2026-12-31 UTC
+Last updated: 2027-01-01 UTC
 
 ## Run log
 
-- 2026-12-31 — 1 record added (Methods: 1, Benchmarking: 0).
+- 2027-01-01 — 7 records added (Methods: 6, Benchmarking: 1).
 
 [Full update log](UPDATE_LOG.md)

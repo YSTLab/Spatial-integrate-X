@@ -2,6 +2,21 @@
 
 Daily searches are grouped by discovery date (UTC). Counts refer to public records added on that date. A paper found by both trackers appears under each catalogue.
 
+## 2027-01-01
+
+- Methods: 6 records added.
+- Benchmarking: 1 record added.
+
+| Catalogue | Publication |
+| --- | --- |
+| Methods | [3D Spatial Biology via Reference-Free Coordinate Transforms](https://europepmc.org/article/PPR/PPR1405849) |
+| Methods | [An energy-based model of transcript interactions reveals multiscale tissue architecture](https://europepmc.org/article/PPR/PPR1407172) |
+| Methods | [ComFlow: an optimal transport framework for deciphering intra- and intercellular signaling landscapes in 2D and 3D tissue systems](https://europepmc.org/article/PPR/PPR1406202) |
+| Methods | [GRACE: Spatial Domain Identification in Serial Sections via Spatial Expression Gradient Graph and Continual Learning](https://europepmc.org/article/PPR/PPR1406232) |
+| Methods | [Integrating spatial multi-omics through adaptive microenvironment weighting with SIGMA](https://europepmc.org/article/PPR/PPR1406135) |
+| Methods | [SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment.](https://europepmc.org/article/MED/43257819) |
+| Benchmarking | [SPIC: Spatial reconstruction of scRNA-seq data via cross-modal manifold alignment.](https://europepmc.org/article/MED/43257819) |
+
 ## 2026-12-31
 
 - Methods: 1 record added.
